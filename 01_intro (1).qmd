@@ -1,0 +1,40 @@
+<!-- 01_intro.qmd -->
+
+# Introduction
+
+## Coding setup
+
+Describe your current coding setup. Include the following information:
+- Operating system
+Windows 11
+- Text editor/IDE
+I use Spider and/or VSCode
+- How do you use LLMs for coding?
+I included Copilot or I use ChatGPT and copy the error messages
+- Other information
+Even though I had an introductory course to python during my bachelors, I am still very new to coding and have more experience with software, than with code
+
+
+## Writing setup
+
+Describe your current writing setup. Include the following information:
+- Operating system
+Windows 11
+- Word processor/text editor
+Latex and Word, however this is edited in VSCode
+- Spell checking/grammar correction
+I useGrammerly for the grammar and spelling checks in Latex most of the time
+- How do you use LLMs for writing?
+I barely use LLMs for writing
+
+
+## AI
+
+- How do you use AI (not only LLMs) outside of writing or coding?
+I use AI for calculating, translating (Deepl) or asking for complex processes, hoever I try to limit my AI use because I feel like, it limits my curiousity and my ability to solve complex problems on my own 
+- Do you pay for LLM usage? If yes, do you pay per use or do you have a subscription? (don't answer this one if it is too personal)
+No, i don't pay for usage, I stick with the freee versions
+- Do you think AI will influence your future positively or negatively in the short/medium/long term.
+It will help me try new things, that I'm not experienced in, such as coding. However, I hope I don't get to lazy and will still try to do things on my own 
+- How do you see yourself using LLMs in the future?
+Mainly for coding and translating, I think my LLM use will increase
